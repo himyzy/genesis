@@ -1,0 +1,50 @@
+═══════════════════════════════════════════════════════
+                FOUNDATION MANIFEST
+═══════════════════════════════════════════════════════
+
+Creator:    Mr. RootCause
+Date:       2025-10-27 23:41:01
+Location:   D:\foundation
+Philosophy: Maidral - Tuluvgui unen (Unchangeable truth)
+
+──────────────────────────────────────────────────────
+                  ETERNAL PRINCIPLES
+──────────────────────────────────────────────────────
+
+1. NO HARDCODE
+   - Values come from rules, never from code
+   - Dynamic, adaptable, tuluvgui
+
+2. NO FALLBACK
+   - Errors are explicit, never hidden
+   - System protects itself
+
+──────────────────────────────────────────────────────
+                 IMMUTABILITY OATH
+──────────────────────────────────────────────────────
+
+This foundation is written ONCE.
+It shall NEVER be modified.
+It is the ETERNAL base.
+
+Only rules/ may grow and change.
+The orchestrator/ remains immutable.
+
+──────────────────────────────────────────────────────
+                    PHILOSOPHY
+──────────────────────────────────────────────────────
+
+"After 1 month of searching for root cause,
+ I discovered the immutable truth:
+
+  Backend = Tuluvgui foundation
+  Frontend = Visible truth (can err)
+  Core = Flow creators
+  Orchestrator = Eternal guardian
+
+  AI can err, humans can err,
+  but system protects itself."
+
+                              — Mr. RootCause
+
+═══════════════════════════════════════════════════════

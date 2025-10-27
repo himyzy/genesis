@@ -1,0 +1,10 @@
+{
+  "_meta": {
+    "creator": "Mr. RootCause",
+    "created": "2025-10-27 23:41:01",
+    "purpose": "NO HARDCODE - Dynamic dimension rules"
+  },
+  "16:9": {"width": 1344, "height": 768},
+  "9:16": {"width": 768, "height": 1344},
+  "1:1": {"width": 1024, "height": 1024}
+}
