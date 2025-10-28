@@ -14,3 +14,4 @@ class Registry:
     def discover(self):
         """Discover all services dynamically."""
         pass
+

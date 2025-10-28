@@ -14,3 +14,4 @@ class Guardian:
     def validate(self, input_data):
         """Validate input strictly - NO FALLBACK!"""
         pass
+

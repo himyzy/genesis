@@ -18,3 +18,4 @@ class ImmutableFoundation:
         self.creator = "Mr. RootCause"
         self.philosophy = "Maidral - Tuluvgui unen"
         pass
+
