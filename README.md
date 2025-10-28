@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 🏛️ FOUNDATION - Immutable Truth
 
 **Created by:** Mr. RootCause
@@ -56,3 +57,6 @@ foundation/
 
 *— Mr. RootCause*
 
+=======
+# genesis
+>>>>>>> 21374dd3b71bc253ae9eac1267601145325b483e
